@@ -1,24 +1,22 @@
-<p align="center">
-  <img src="images/ienground_profile_2024.png" width="160" alt="이현우 IENGROUND" />
+<p align="right">
+  <strong>English</strong> · <a href="./README_ko.md">한국어</a>
 </p>
 
-<p align="center">
-  <img src="images/logo512.png" width="24" height="24" alt="IENGROUND Logo" />
-</p>
+<a href="https://www.ien.zone/en/about">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/header-en-dark.webp" />
+    <img src="images/header-en-light.webp" width="100%" alt="Hello, This is IENGROUND." />
+  </picture>
+</a>
 
-<h1 align="center">안녕하세요, 아이엔입니다 👋</h1>
-
-<p align="center">
-  <strong>이현우 IENGROUND</strong><br />
-  모바일 개발자 · 웹 개발자 · 그래픽 디자이너
-</p>
+<h1 align="center">Hyunwoo Rhee / IENGROUND</h1>
 
 <p align="center">
-  <a href="https://www.ien.zone/project" title="포트폴리오">
+  <a href="https://www.ien.zone/en/project" title="Portfolio">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="icons/icon-global-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="icons/icon-global-light.svg" />
-      <img src="icons/icon-global-light.svg" width="24" height="24" alt="포트폴리오" />
+      <img src="icons/icon-global-light.svg" width="24" height="24" alt="Portfolio" />
     </picture>
   </a>
   &nbsp;&nbsp;
@@ -38,33 +36,99 @@
     </picture>
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:my@ien.zone" title="이메일">
+  <a href="mailto:my@ien.zone" title="Email">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="icons/icon-mail-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="icons/icon-mail-light.svg" />
-      <img src="icons/icon-mail-light.svg" width="24" height="24" alt="이메일" />
+      <img src="icons/icon-mail-light.svg" width="24" height="24" alt="Email" />
     </picture>
   </a>
   &nbsp;&nbsp;
-  <a href="https://blog.ien.zone" title="블로그">
+  <a href="https://blog.ien.zone" title="Blog">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="icons/icon-blog-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="icons/icon-blog-light.svg" />
-      <img src="icons/icon-blog-light.svg" width="24" height="24" alt="블로그" />
+      <img src="icons/icon-blog-light.svg" width="24" height="24" alt="Blog" />
     </picture>
   </a>
 </p>
 
-## 소개
+I build Android and iOS apps and open-source libraries with Compose Multiplatform, develop websites with Next.js and React, and design graphics.
 
-무언가를 만드는 게 좋아서 레고 조립과 Minecraft를 즐겨했습니다. PowerPoint로 게임을 만들고, 조별과제에서는 발표 자료를 맡는 경우가 많았습니다. 한때는 자동차 디자이너를 꿈꾸기도 했고, 그래픽 디자인을 하다 현재는 코드를 직조하는 작업을 하고 있습니다. 상상하고, 만들고, 그것을 꺼내놓을 수 있다는 것보다 더 가치있고 즐거운 일이 있을까요?
+I grew up building with LEGO and playing Minecraft. I made games in PowerPoint and often volunteered to make the slides for group projects. I once wanted to design cars. I went on to work in graphic design and started building Android apps in 2017.
 
-2017년부터 Android 개발을 시작해 현재는 <strong>Compose Multiplatform</strong>으로 <strong>Android</strong> 및 <strong>iOS</strong> 어플리케이션을 개발하고 있습니다. 고객이 원하는 소프트웨어를 만들기 위해 많은 대화를 나누며 진행하고 있습니다. 혼자 진행해 쉴 새 없이 바쁘지만, 그만큼 고객의 프로젝트를 더 잘 이해하고 있다고 자부합니다.
+I still haven’t found anything more rewarding or fun than dreaming something up, making it, and sharing it with the world.
 
-## 기술 스택
+## Mobile Developer
 
-| 분야 | 기술 및 도구 |
-| --- | --- |
-| 개발 | ![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-1E1E2E?style=flat-square&logo=jetpackcompose&logoColor=4285F4) ![Kotlin](https://img.shields.io/badge/Kotlin-1E1E2E?style=flat-square&logo=kotlin&logoColor=7F52FF) ![React](https://img.shields.io/badge/React-1E1E2E?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-1E1E2E?style=flat-square&logo=typescript&logoColor=3178C6) ![Firebase](https://img.shields.io/badge/Firebase-1E1E2E?style=flat-square&logo=firebase&logoColor=DD2C00) |
-| 디자인 | ![Figma](https://img.shields.io/badge/Figma-1E1E2E?style=flat-square&logo=figma&logoColor=F24E1E) ![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-1E1E2E?style=flat-square&logo=adobephotoshop&logoColor=31A8FF) ![Adobe Illustrator](https://img.shields.io/badge/Adobe_Illustrator-1E1E2E?style=flat-square&logo=adobeillustrator&logoColor=FF9A00) ![Stitch](https://img.shields.io/badge/Stitch-1E1E2E?style=flat-square&logo=stitch&logoColor=white) |
-| 작업 환경 | ![Android Studio](https://img.shields.io/badge/Android_Studio-1E1E2E?style=flat-square&logo=androidstudio&logoColor=3DDC84) ![WebStorm](https://img.shields.io/badge/WebStorm-1E1E2E?style=flat-square&logo=webstorm&logoColor=00CDD7) ![GitHub](https://img.shields.io/badge/GitHub-1E1E2E?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-1E1E2E?style=flat-square&logo=postman&logoColor=FF6C37) ![Notion](https://img.shields.io/badge/Notion-1E1E2E?style=flat-square&logo=notion&logoColor=white) |
+### A pocket full of sensors
+
+A high school team project called for several sensors and a processor to make sense of their readings. I didn’t have to look far. I was already carrying all that hardware in my pocket.
+
+### A way to reach people
+
+Imagine your classroom number appearing on your lock screen ten minutes before class. You can keep walking without digging through your timetable. Notifications are one reason I fell in love with mobile development. I can help someone at just the right moment, before they even open the app.
+
+### Development log
+
+- 2024–25 · **AXT MediaOffice** — Built the media system for Art & Technology at Sogang University
+- 2021 · **Albatross Reminder** — Interview with the campus press
+- 2019 · **Blog Planner** — Passed 5K downloads
+- 2019 · **Emoditor** — Passed 10K downloads
+
+[View portfolio →](https://www.ien.zone/en/project)
+
+## Graphic Designer
+
+### Where should I leave space?
+
+You spot the date on a concert poster at a glance. You open an app and know just where to tap. To me, those are the moments when design becomes invisible.
+
+When something gets lost in a layout, I start by clearing a little space around it. Sometimes dropping a color or opening up the space between lines is all it takes to bring it into focus.
+
+[Explore the IENLAB brand →](https://www.ien.zone/en/brand)
+
+## How I work
+
+**I build apps.** I use Kotlin and Compose Multiplatform to share code across Android and iOS while keeping each app familiar to the people who use it.
+
+**I build for the web.** I built the [IENLAB website](https://www.ien.zone/en) with React and TypeScript for the interface and Next.js for routing.
+
+**I connect services.** I use Firebase or Supabase for sign-in and data storage so people can pick up on the web where they left off on their phones.
+
+**I design.** I use Figma, Illustrator, and Photoshop to design everything from the buttons you tap every day to brand identities and printed pieces you can hold.
+
+**Here’s my workspace.** I use Android Studio and IntelliJ IDEA for apps and libraries, and WebStorm for the web. I keep workspaces separate in Orca and track tasks in Linear.
+
+<details>
+<summary><strong>My journey · Education / Awards & recognition / Activities</strong></summary>
+
+### Education
+
+- **2025** · Sogang University, Art & Technology — Bachelor of Arts and Science, cum laude
+- **2019** · Gyeongsan Science High School — 10th graduating class
+
+### Awards & recognition
+
+- **2024** · Sogang Convergence Technology Competition (Fall) · @OMO_unofficial — Grand Prize
+- **2024** · Small Creators Group · @OMO_unofficial — Outstanding Team
+- **2024** · Creative Capstone Project II — Best Work
+- **2021** · Creative Algorithm — Final Best Work
+- **2021** · Intro to Creative Computing — Final Best Work
+
+### Activities
+
+- **2024** · Art & Technology Conference — Design Team Lead
+- **2021** · 2nd Art & Technology Student Council, MAGENTA — President
+- **2021** · School of Media, Arts and Science Freshman Orientation Committee — Section C Member
+- **2020** · Art & Technology Conference — Branding Team Member
+- **2020** · 1st Student Council of the School of Media, Arts and Science, Zoom-人 — Design Team Member
+- **2016–17** · Team Qwerty — UI/UX Designer
+
+</details>
+
+## What could we make together?
+
+I work independently and talk with clients throughout each project to understand what they need. Have an app or website in mind, or a question about my work? Send me an email. I’ll read it carefully and write back.
+
+[my@ien.zone](mailto:my@ien.zone) · [Blog](https://blog.ien.zone) · [Instagram](https://www.instagram.com/ienlab)
