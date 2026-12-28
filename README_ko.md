@@ -12,45 +12,30 @@
 <h1 align="center">이현우 IENGROUND</h1>
 
 <p align="center">
-  <a href="https://www.ien.zone/project" title="포트폴리오">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="icons/icon-global-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="icons/icon-global-light.svg" />
-      <img src="icons/icon-global-light.svg" width="24" height="24" alt="포트폴리오" />
-    </picture>
-  </a>
+  <a href="https://www.ien.zone/project" title="포트폴리오"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="icons/icon-global-dark.svg" /><source
+    media="(prefers-color-scheme: light)" srcset="icons/icon-global-light.svg" /><img
+    src="icons/icon-global-light.svg" width="24" height="24" alt="포트폴리오" /></picture></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/ienground" title="GitHub">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="icons/icon-github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="icons/icon-github-light.svg" />
-      <img src="icons/icon-github-light.svg" width="24" height="24" alt="GitHub" />
-    </picture>
-  </a>
+  <a href="https://github.com/ienground" title="GitHub"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="icons/icon-github-dark.svg" /><source
+    media="(prefers-color-scheme: light)" srcset="icons/icon-github-light.svg" /><img
+    src="icons/icon-github-light.svg" width="24" height="24" alt="GitHub" /></picture></a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/ienlab" title="Instagram">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="icons/icon-instagram-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="icons/icon-instagram-light.svg" />
-      <img src="icons/icon-instagram-light.svg" width="24" height="24" alt="Instagram" />
-    </picture>
-  </a>
+  <a href="https://www.instagram.com/ienlab" title="Instagram"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="icons/icon-instagram-dark.svg" /><source
+    media="(prefers-color-scheme: light)" srcset="icons/icon-instagram-light.svg" /><img
+    src="icons/icon-instagram-light.svg" width="24" height="24" alt="Instagram" /></picture></a>
   &nbsp;&nbsp;
-  <a href="mailto:my@ien.zone" title="이메일">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="icons/icon-mail-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="icons/icon-mail-light.svg" />
-      <img src="icons/icon-mail-light.svg" width="24" height="24" alt="이메일" />
-    </picture>
-  </a>
+  <a href="mailto:my@ien.zone" title="이메일"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="icons/icon-mail-dark.svg" /><source
+    media="(prefers-color-scheme: light)" srcset="icons/icon-mail-light.svg" /><img
+    src="icons/icon-mail-light.svg" width="24" height="24" alt="이메일" /></picture></a>
   &nbsp;&nbsp;
-  <a href="https://blog.ien.zone" title="블로그">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="icons/icon-blog-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="icons/icon-blog-light.svg" />
-      <img src="icons/icon-blog-light.svg" width="24" height="24" alt="블로그" />
-    </picture>
-  </a>
+  <a href="https://blog.ien.zone" title="블로그"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="icons/icon-blog-dark.svg" /><source
+    media="(prefers-color-scheme: light)" srcset="icons/icon-blog-light.svg" /><img
+    src="icons/icon-blog-light.svg" width="24" height="24" alt="블로그" /></picture></a>
 </p>
 
 Compose Multiplatform으로 Android·iOS 앱과 오픈소스 라이브러리를 만들고, Next.js와 React로 웹을 개발하며 그래픽 디자인을 합니다.

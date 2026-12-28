@@ -12,45 +12,30 @@
 <h1 align="center">Hyunwoo Rhee / IENGROUND</h1>
 
 <p align="center">
-  <a href="https://www.ien.zone/en/project" title="Portfolio">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="icons/icon-global-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="icons/icon-global-light.svg" />
-      <img src="icons/icon-global-light.svg" width="24" height="24" alt="Portfolio" />
-    </picture>
-  </a>
+  <a href="https://www.ien.zone/en/project" title="Portfolio"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="icons/icon-global-dark.svg" /><source
+    media="(prefers-color-scheme: light)" srcset="icons/icon-global-light.svg" /><img
+    src="icons/icon-global-light.svg" width="24" height="24" alt="Portfolio" /></picture></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/ienground" title="GitHub">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="icons/icon-github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="icons/icon-github-light.svg" />
-      <img src="icons/icon-github-light.svg" width="24" height="24" alt="GitHub" />
-    </picture>
-  </a>
+  <a href="https://github.com/ienground" title="GitHub"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="icons/icon-github-dark.svg" /><source
+    media="(prefers-color-scheme: light)" srcset="icons/icon-github-light.svg" /><img
+    src="icons/icon-github-light.svg" width="24" height="24" alt="GitHub" /></picture></a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/ienlab" title="Instagram">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="icons/icon-instagram-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="icons/icon-instagram-light.svg" />
-      <img src="icons/icon-instagram-light.svg" width="24" height="24" alt="Instagram" />
-    </picture>
-  </a>
+  <a href="https://www.instagram.com/ienlab" title="Instagram"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="icons/icon-instagram-dark.svg" /><source
+    media="(prefers-color-scheme: light)" srcset="icons/icon-instagram-light.svg" /><img
+    src="icons/icon-instagram-light.svg" width="24" height="24" alt="Instagram" /></picture></a>
   &nbsp;&nbsp;
-  <a href="mailto:my@ien.zone" title="Email">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="icons/icon-mail-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="icons/icon-mail-light.svg" />
-      <img src="icons/icon-mail-light.svg" width="24" height="24" alt="Email" />
-    </picture>
-  </a>
+  <a href="mailto:my@ien.zone" title="Email"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="icons/icon-mail-dark.svg" /><source
+    media="(prefers-color-scheme: light)" srcset="icons/icon-mail-light.svg" /><img
+    src="icons/icon-mail-light.svg" width="24" height="24" alt="Email" /></picture></a>
   &nbsp;&nbsp;
-  <a href="https://blog.ien.zone" title="Blog">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="icons/icon-blog-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="icons/icon-blog-light.svg" />
-      <img src="icons/icon-blog-light.svg" width="24" height="24" alt="Blog" />
-    </picture>
-  </a>
+  <a href="https://blog.ien.zone" title="Blog"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="icons/icon-blog-dark.svg" /><source
+    media="(prefers-color-scheme: light)" srcset="icons/icon-blog-light.svg" /><img
+    src="icons/icon-blog-light.svg" width="24" height="24" alt="Blog" /></picture></a>
 </p>
 
 I build Android and iOS apps and open-source libraries with Compose Multiplatform, develop websites with Next.js and React, and design graphics.
